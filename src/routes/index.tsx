@@ -4,10 +4,10 @@ import { useEffect } from "react";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Amaya Dental Clinic — Best Dental Clinic in Sahakar Nagar, Bengaluru" },
-      { name: "description", content: "Expert dental care in Sahakar Nagar, Bengaluru. 5.0★ from 144 patients. Invisalign, implants, veneers, teeth whitening, and preventive care." },
-      { property: "og:title", content: "Amaya Dental Clinic — Sahakar Nagar, Bengaluru" },
-      { property: "og:description", content: "Healthy teeth and gums start with the right habits. Visit Amaya Dental for advanced, painless, and personalized dental treatments." },
+      { title: "Acharya Dental Clinic — Best Dental Clinic in Andrahalli, Bengaluru" },
+      { name: "description", content: "Expert dental care in Andrahalli, Bengaluru. 4.7★ from 265 patients. Invisalign, implants, veneers, teeth whitening, and preventive care." },
+      { property: "og:title", content: "Acharya Dental Clinic — Andrahalli, Bengaluru" },
+      { property: "og:description", content: "Healthy teeth and gums start with the right habits. Visit Acharya Dental for advanced, painless, and personalized dental treatments." },
     ],
   }),
   component: Index,
